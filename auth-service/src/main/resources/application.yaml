@@ -1,0 +1,28 @@
+server:
+  port: 5001
+
+spring:
+  application:
+    name: auth-service
+  datasource:
+    url: jdbc:mysql://localhost:3306/fullstack
+    username: root
+    password: Chethan@0703
+    driver-class-name=com:
+      mysql:
+        cj:
+          jdbc:
+            Driver:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+jwt:
+  secret: mysecretkeymysecretkeymysecretkey
+  expiration: 86400000
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    enabled: true

@@ -1,0 +1,19 @@
+server:
+  port: 5000
+
+spring:
+  application:
+    name: api-gateway
+
+  cloud:
+    gateway:
+      routes:
+        - id: auth
+          uri: http://localhost:5001
+          predicates:
+            - Path=/auth/**
+
+        - id: product
+          uri: http://localhost:5002
+          predicates:
+            - Path=/products/**
